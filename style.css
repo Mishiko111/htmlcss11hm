@@ -1,0 +1,96 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+header {
+  width: 100%;
+  height: 70px;
+  background-color: rgb(255, 255, 255);
+  position: fixed;
+  top: 0;
+  left: 0;
+
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+nav {
+  display: flex;
+  justify-content: center;
+  font-size: 15px;
+  gap: 40px;
+}
+.abs {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+
+  left: 0;
+  bottom: 200px;
+}
+.abs1 {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+
+  left: 0;
+  bottom: 300px;
+}
+
+.abs2 {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  position: absolute;
+  top: 110px;
+  left: 0;
+}
+.abs h1 {
+  font-size: 130px;
+}
+.abs2 h2 {
+  font-size: 25px;
+  font-weight: 300;
+}
+.abs1 h2 {
+  font-size: 20px;
+}
+.absParent {
+  display: flex;
+  justify-content: center;
+  position: relative;
+}
+
+video {
+  width: 100%;
+}
+.bttn1 {
+  position: fixed;
+  bottom: 5px;
+  right: 50px;
+  background-color: black;
+  color: white;
+  padding: 15px 20px;
+  font-size: 20px;
+}
+.bttn {
+  position: absolute;
+  background-color: black;
+  color: white;
+  bottom: 300px;
+  left: 800px;
+  padding: 10px 12px;
+}
